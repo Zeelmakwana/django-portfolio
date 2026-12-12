@@ -9,59 +9,112 @@ def portfolio_page(request):
     # YOUR NEW, COMPLETE PROJECTS LIST
     projects = [
         {
+            'title': 'AtmoGraph – Supply Chain Risk Prediction',
+            'description': 'An AI-powered supply chain risk prediction platform using NLP, Neo4j knowledge graphs, and Graph Neural Networks (GNN) with FastAPI and React.',
+            'image': 'mzapp/images/atmograph.webp',
+            'github_link': 'https://github.com/Zeelmakwana/atmograph',
+            'tags': ['GNN', 'Neo4j', 'NLP', 'FastAPI', 'React'],
+            'category': 'ai'
+        },
+        {
+            'title': 'AcousticSpace – Audio Deepfake Detection',
+            'description': 'A full-stack audio deepfake detection platform utilizing CNN-based spatial reverb & respiratory cadence forensics, PyTorch, FastAPI, and React.',
+            'image': 'mzapp/images/acousticspace.webp',
+            'github_link': 'https://github.com/Zeelmakwana/AcousticSpace-Deepfake-Detection',
+            'tags': ['PyTorch', 'CNN', 'FastAPI', 'React', 'Docker'],
+            'category': 'ai'
+        },
+        {
+            'title': 'Indian Movie Recommendation System',
+            'description': 'A content-based recommendation system for 700+ Indian movies using TF-IDF, Cosine Similarity, and an interactive Streamlit application.',
+            'image': 'mzapp/images/movie_recommendation.webp',
+            'github_link': 'https://github.com/Zeelmakwana/Movie-Recommendation-System',
+            'tags': ['Python', 'Scikit-learn', 'TF-IDF', 'Streamlit'],
+            'category': 'ai'
+        },
+        {
             'title': 'All-in-One Media Toolkit',
             'description': 'A powerful desktop GUI tool in Python using Tkinter that combines YouTube downloading, media conversion, PDF tools, and QR code generation.',
-            'image': 'mzapp/images/all_in_one.png',
-            'github_link': 'https://github.com/Zeelmakwana/allinone-media-toolkit'
+            'image': 'mzapp/images/all_in_one.webp',
+            'github_link': 'https://github.com/Zeelmakwana/allinone-media-toolkit',
+            'tags': ['Python', 'Tkinter', 'FFmpeg', 'Automation'],
+            'category': 'app'
         },
         {
             'title': 'Exam Chatbot',
             'description': 'A specialized chatbot for DDCET exam inquiries, built with Python, Flask, and machine learning models.',
-            'image': 'mzapp/images/exam_bot.png',
-            'github_link': 'https://github.com/Zeelmakwana/exam_chatbot.pdf'
+            'image': 'mzapp/images/exam_bot.webp',
+            'github_link': 'https://github.com/Zeelmakwana/exam_chatbot',
+            'tags': ['Python', 'Flask', 'NLP', 'ML'],
+            'category': 'ai'
         },
         {
             'title': 'Laptop Price Predictor',
             'description': 'A machine learning project using Streamlit that predicts laptop prices based on a trained model and dataset.',
-            'image': 'mzapp/images/laptop_price.png',
-            'github_link': 'https://github.com/Zeelmakwana/laptop-price-predictor'
+            'image': 'mzapp/images/laptop_price.webp',
+            'github_link': 'https://github.com/Zeelmakwana/laptop-price-predictor',
+            'tags': ['Python', 'Scikit-learn', 'Regression', 'Streamlit'],
+            'category': 'ai'
         },
         {
             'title': 'AI Music Player',
             'description': 'An intelligent media player built with Python, featuring a linked list data structure and AI-powered functionalities.',
-            'image': 'mzapp/images/music_player.png',
-            'github_link': 'https://github.com/Zeelmakwana/music_player_in_python-'
+            'image': 'mzapp/images/music_player.webp',
+            'github_link': 'https://github.com/Zeelmakwana/music_player_in_python-',
+            'tags': ['Python', 'DSA', 'AI'],
+            'category': 'app'
         },
         {
             'title': 'Domain Finder',
             'description': 'A Flask ML web app that recommends a tech domain (e.g., Web Dev, AI) based on user-selected programming languages.',
-            'image': 'mzapp/images/domain_finder.png',
-            'github_link': 'https://github.com/Zeelmakwana/domain-finder'
+            'image': 'mzapp/images/domain_finder.webp',
+            'github_link': 'https://github.com/Zeelmakwana/domain-finder',
+            'tags': ['Python', 'Flask', 'Machine Learning'],
+            'category': 'ai'
         },
         {
             'title': 'AI Image Classifier',
             'description': 'An AI-powered application that uses various APIs for visual predictions and image classification.',
-            'image': 'mzapp/images/img_clasi.png',
-            'github_link': 'https://github.com/Zeelmakwana/imgclasi'
+            'image': 'mzapp/images/img_clasi.webp',
+            'github_link': 'https://github.com/Zeelmakwana/imgclasi',
+            'tags': ['Python', 'Computer Vision', 'APIs'],
+            'category': 'ai'
         },
         {
             'title': 'Student Attendance System',
             'description': 'A full-stack web application for managing student attendance, built with PHP, MySQL, HTML, and CSS.',
-            'image': 'mzapp/images/attandance_sys.png',
-            'github_link': 'https://github.com/Zeelmakwana/Student-Attandence-System-Using-php'
+            'image': 'mzapp/images/attandance_sys.webp',
+            'github_link': 'https://github.com/Zeelmakwana/Student-Attandence-System-Using-php',
+            'tags': ['PHP', 'MySQL', 'HTML/CSS'],
+            'category': 'app'
         }
     ]
 
     # YOUR EXPERIENCE DATA
-    # YOUR EXPERIENCE DATA
     experience = [
+        {
+            'role': 'Data Science & Machine Learning Intern',
+            'company': 'Infotact Solutions',
+            'period': 'June 2026 – August 2026',
+            'location': 'Remote',
+            'description': 'Developed an AI-powered audio deepfake detector using a CNN-based PyTorch model, FastAPI, and React. Built end-to-end ML pipelines for audio preprocessing, model inference, prediction, and full-stack deployment with Docker and PostgreSQL.',
+            'certificate': 'mzapp/images/infotact_internship_certificate.pdf'
+        },
+        {
+            'role': 'Artificial Intelligence Intern',
+            'company': 'Codec Technologies',
+            'period': 'May 2026 – June 2026',
+            'location': 'Remote',
+            'description': 'Applied Python to data preprocessing, model training, and evaluation in ML workflows. Explored Deep Learning, CNNs, and NLP techniques within practical AI workflows.',
+            'certificate': 'mzapp/images/codec_internship_certificate.pdf'
+        },
         {
             'role': 'Android Development Intern',
             'company': 'Prelax Infotech',
             'period': 'July 2023 - August 2023',
             'location': 'Surat, Gujarat, India',
             'description': 'Honed mobile app development skills by contributing to various stages of app creation, from concept to deployment.',
-            'certificate': 'mzapp/images/prelax internship completion certificate.pdf'  # <-- ADD THIS LINE
+            'certificate': 'mzapp/images/prelax internship completion certificate.pdf'
         },
         {
             'role': 'Web Development Intern (PHP)',
@@ -69,19 +122,22 @@ def portfolio_page(request):
             'period': 'September 2022 - October 2022',
             'location': 'Surat, Gujarat, India',
             'description': 'Contributed to innovative projects and expanded skills in PHP-based web development and back-end logic.',
-            'certificate': 'mzapp/images/Zeel-internship-certi.pdf'  # <-- AND ADD THIS LINE
+            'certificate': 'mzapp/images/Zeel-internship-certi.pdf'
         }
     ]
 
-    # YOUR SKILLS DATA
+    # YOUR SKILLS DATA (TOP 10 SKILLS)
     skills = [
         {'name': 'Python', 'icon': 'python/python-original.svg'},
-        {'name': 'TensorFlow', 'icon': 'tensorflow/tensorflow-original.svg'},
         {'name': 'PyTorch', 'icon': 'pytorch/pytorch-original.svg'},
         {'name': 'Scikit-learn', 'icon': 'scikitlearn/scikitlearn-original.svg'},
+        {'name': 'Pandas', 'icon': 'pandas/pandas-original.svg'},
+        {'name': 'NumPy', 'icon': 'numpy/numpy-original.svg'},
+        {'name': 'FastAPI', 'icon': 'fastapi/fastapi-original.svg'},
         {'name': 'Django', 'icon': 'django/django-plain.svg'},
-        {'name': 'Streamlit', 'icon': 'streamlit/streamlit-original.svg'},
-        {'name': 'Jupyter', 'icon': 'jupyter/jupyter-original.svg'},
+        {'name': 'MySQL', 'icon': 'mysql/mysql-original.svg'},
+        {'name': 'Docker', 'icon': 'docker/docker-original.svg'},
+        {'name': 'Git', 'icon': 'git/git-original.svg'},
     ]
     
     # NEW CERTIFICATIONS DATA
